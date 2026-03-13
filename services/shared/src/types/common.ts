@@ -32,12 +32,12 @@ export interface ServiceResponse<T> {
   success: boolean;
   data?: T;
   error?: ErrorResponse;
-  metadata?: Record<string, any>;
+  metadata?: Record<string, unknown>;
 }
 
 export interface ErrorResponse {
   code: string;
   message: string;
-  details?: any;
+  details?: unknown;
 }
 

@@ -2,13 +2,16 @@
 
 **Date:** 2025-12-23  
 **Version:** 4.0.0  
-**Status:** 🟢 Phase 1 Complete - Ready for Implementation
+**Status:** ℹ️ Historical planning snapshot - superseded by current status documents
+**Current References:** [../STAYOS_MASTER_BLUEPRINT.md](../STAYOS_MASTER_BLUEPRINT.md) | [../PROJECT_STATUS.md](../PROJECT_STATUS.md)
 
 ---
 
 ## 🎯 What is StayOS?
 
 **StayOS** is a comprehensive **Property Management System (PMS)** for the hospitality industry, designed to serve properties from small hotels to large enterprise chains, with a focus on emerging markets.
+
+> Note: this document captures an earlier planning baseline. For the current project-wide reality, roadmap, and testing posture, use the master blueprint and current project status documents linked above.
 
 ### Key Features
 - 🏨 **Property Management** - Multi-property support, inventory, unit types
@@ -24,7 +27,9 @@
 
 ---
 
-## 📊 Project Status
+## 📊 Original Planning Baseline (Historical)
+
+This section reflects the earlier implementation baseline for the project. Actual execution has progressed beyond this point, but the platform is still only partially implemented and the full required test pyramid is not yet complete.
 
 ### ✅ Phase 1: Design & Documentation (COMPLETE)
 
@@ -39,7 +44,7 @@
 
 **Total Lines of Code/Documentation:** ~15,000+ lines
 
-### ⏳ Phase 2: Implementation (NOT STARTED)
+### ⏳ Phase 2: Implementation (Historical baseline)
 
 | Component | Status | Priority |
 |-----------|--------|----------|
@@ -200,6 +205,7 @@ psql -d stayos_dev -f docs/database/schema_property_management.sql
 | `docs/api/openapi.yaml` | OpenAPI 3.1.0 specification | 8,500+ |
 | `docs/api/API_SPECIFICATION.md` | API reference guide | 1,100+ |
 | `docs/database/*.sql` | Database schemas | 3,500+ |
+| `docs/STAYOS_MASTER_BLUEPRINT.md` | Authoritative current blueprint and roadmap | 400+ |
 | `docs/PROJECT_STATUS.md` | Detailed project status | 480+ |
 
 ---
@@ -271,6 +277,7 @@ psql -d stayos_dev -f docs/database/schema_property_management.sql
 ## 📞 Resources
 
 - **Documentation:** `docs/` directory
+- **Master Blueprint:** `docs/STAYOS_MASTER_BLUEPRINT.md`
 - **API Spec:** `docs/api/openapi.yaml`
 - **Swagger UI:** http://localhost:3000 (after `npm run api:docs`)
 - **Database Schemas:** `docs/database/`
@@ -278,7 +285,7 @@ psql -d stayos_dev -f docs/database/schema_property_management.sql
 
 ---
 
-**Status:** ✅ Phase 1 Complete - Ready for Implementation  
-**Blocker:** Technology stack decision needed  
-**Next Milestone:** First working endpoint
+**Status:** ℹ️ Historical planning snapshot - see current blueprint and status docs  
+**Current State:** Partial implementation with strong architecture and infrastructure foundations  
+**Testing Note:** The required test pyramid is still incomplete
 

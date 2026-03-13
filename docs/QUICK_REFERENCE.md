@@ -113,6 +113,8 @@ PGPASSWORD=postgres psql -h localhost -U postgres -d stayos_dev \
 | File | Location |
 |------|----------|
 | Main README | `README.md` |
+| Master Blueprint | `docs/STAYOS_MASTER_BLUEPRINT.md` |
+| Project Status | `docs/PROJECT_STATUS.md` |
 | Migration Guide | `docs/MIGRATION_GUIDE.md` |
 | Troubleshooting | `docs/TROUBLESHOOTING.md` |
 | Project Structure | `docs/PROJECT_STRUCTURE.md` |
@@ -245,6 +247,8 @@ cd backend && npm install
 ### Documentation
 
 - [Main README](../README.md)
+- [Master Blueprint](STAYOS_MASTER_BLUEPRINT.md)
+- [Project Status](PROJECT_STATUS.md)
 - [Migration Guide](MIGRATION_GUIDE.md)
 - [Troubleshooting](TROUBLESHOOTING.md)
 - [Project Structure](PROJECT_STRUCTURE.md)

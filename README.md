@@ -198,6 +198,7 @@ npm run api:docs
 ### Core Documentation
 
 - **[API Specification](api/README.md)** - OpenAPI specification and API reference
+- **[Master Blueprint](docs/STAYOS_MASTER_BLUEPRINT.md)** - Authoritative end-to-end blueprint, stakeholder summary, and roadmap
 - **[Database Guide](backend/database/README.md)** - Database schemas and setup
 - **[Architecture](docs/architecture/ADR.md)** - Architecture Decision Records
 - **[Visual Diagrams](docs/architecture/VISUAL_DIAGRAMS.md)** - Project structure diagrams
@@ -391,6 +392,7 @@ npm run api:validate
 - **[Project Overview](docs/planning/PROJECT_OVERVIEW.md)** - High-level project overview
 - **[Next Steps Roadmap](docs/planning/NEXT_STEPS_ROADMAP.md)** - Implementation roadmap
 - **[Project Status](docs/PROJECT_STATUS.md)** - Current project status
+- **[Master Blueprint](docs/STAYOS_MASTER_BLUEPRINT.md)** - Consolidated architecture, roadmap, risks, and delivery narrative
 - **[Quick Reference](docs/QUICK_REFERENCE.md)** - Essential commands and paths
 
 ### API Documentation
